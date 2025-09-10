@@ -15,6 +15,7 @@ body{
 .main-header {
   width: 100%;
   position: fixed;
+  padding: 5px 90px 5px 90px;
   top: 0;
   left: 0;
   z-index: 999;
@@ -24,8 +25,8 @@ body{
 }
 
 .container {
-  max-width: 1200px;
-  margin: 0 auto;
+  max-width: 1400px;
+  /* margin: 0 ; */
   padding: 0 20px;
   display: flex;
   justify-content: space-between;
@@ -714,7 +715,7 @@ span{
 .grid-section {
   display: grid;
   grid-template-columns: repeat(3, 1fr);
-  gap: 20px;
+  gap: 40px;
   padding: 80px 90px 200px;
   background-color: #fff;
 }
@@ -986,11 +987,11 @@ span{
   }
 }
 /* footer................ */
-/* Footer Base */
+
 .footer {
-  background: #0e3a2d; /* Dark Green */
+  background: #0e3a2d; 
   color: #ccc;
-  padding: 40px 20px 20px;
+  padding: 40px 90px 20px 90px;
   font-family: Arial, sans-serif;
 }
 
@@ -998,17 +999,15 @@ span{
   display: grid;
   grid-template-columns: 1.5fr 1fr 1fr 1fr;
   gap: 30px;
-  max-width: 1200px;
-  margin: auto;
+  max-width: 1400px;
+  /* margin: auto; */
   align-items: flex-start;
 }
 
-/* Logo */
 .footer-logo img {
   max-width: 180px;
 }
 
-/* Columns */
 .footer-column h4 {
   color: #fff;
   margin-bottom: 15px;
@@ -1037,13 +1036,11 @@ span{
   text-decoration: underline;
 }
 
-/* Contact */
 .footer-column p {
   margin: 8px 0;
   font-size: 14px;
 }
 
-/* Social */
 .footer-social a{
 
   color: #ccc;
@@ -1055,7 +1052,6 @@ span{
   color: #fff;
 }
 
-/* Bottom */
 .footer-bottom {
   text-align: center;
   border-top: 1px solid rgba(255,255,255,0.1);
@@ -1065,7 +1061,6 @@ span{
   color: #ccc;
 }
 
-/* Responsive */
 @media (max-width: 900px) {
   .footer-container {
     grid-template-columns: repeat(2, 1fr);
